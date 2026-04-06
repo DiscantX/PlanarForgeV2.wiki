@@ -42,3 +42,7 @@ When a fidelity test fails:
 1. Check for **Offset Drift**: Ensure field sizes in the schema match the binary structure.
 2. Check for **Duplicate Field Names**: Ensure every field in a section has a unique name to prevent data overwriting.
 3. Check for **Shared Offsets**: In formats like WED, verify that multiple sections aren't clobbering each other's data during the write pass.
+
+---
+
+For a detailed chronological history of the bugs found and fixed during the development of the fidelity engine, see the [[Engineering-Log-Fidelity-Fixes]].

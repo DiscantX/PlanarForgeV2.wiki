@@ -29,3 +29,7 @@ The WED file follows this physical sequence:
 5. Global Data Pools (Tilemaps, Polygons, Vertices, etc.)
 
 By modeling these as flat global sections and using recomputation logic, PlanarForge allows for resizing map overlays or adding/removing polygons without breaking the file's internal integrity.
+
+---
+
+For the chronological development history and troubleshooting details of these features, see the [[Engineering-Log-WED-Upgrade]].
